@@ -35,6 +35,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - UIImage
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bebf62b2e35fc34e95d2c596e606914
+    m_Address: 001
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Prfab
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5d0998ff9b82c6d4aaae66d32ff164f0
     m_Address: city-of-gold-coast-HdWvE7jALj8-unsplash
     m_ReadOnly: 0

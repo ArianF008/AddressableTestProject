@@ -87,6 +87,7 @@ MonoBehaviour:
     m_LabelNames:
     - default
     - UIImage
+    - Prfab
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 8bbe261f2ee88c846872f347f37a41ad, type: 2}
